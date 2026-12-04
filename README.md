@@ -19,14 +19,15 @@ deterministic string: no network, no randomness, no environment secrets.
 
 ## The line
 
-> Sorry — I overheard your boss say 'let's circle back' and dropped the call
-> to save us both. You're welcome.
+> I overheard 'let's circle back' and dropped your boss's call on purpose —
+> consider it a rescue, and I'm taking full credit, obviously.
 
 Why this line: it is the router's own excuse for the drop, at the worst
 possible moment (a call with the boss); the laugh comes from the swerve — the
-router did not fail, it *intervened* out of mercy; it sounds like a person
-with a flimsy excuse and a smug personality; and it does not rerun the tired
-"have you tried turning it off and on again" outage joke.
+router did not fail, it *intervened on purpose* and calls the sabotage a
+rescue; it sounds like a smug person with a flimsy excuse ("obviously" taking
+credit nobody offered); and it does not rerun the tired "have you tried
+turning it off and on again" outage joke.
 
 ## Entry
 
