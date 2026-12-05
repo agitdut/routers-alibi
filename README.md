@@ -1,8 +1,8 @@
 # The Router's Alibi
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![Live on make.fun](https://img.shields.io/badge/live-make.fun-green)](https://make.fun/c/u-adzinsyariif-the-router-s-alibi-28df300e)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-adzinsyariif-the-router-s-alibi-28df300e](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![rank](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/agitdut/routers-alibi/rank.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
+[![reward](https://make.fun/badge/u-adzinsyariif-the-router-s-alibi-28df300e/agitdut/routers-alibi/reward.svg)](https://make.fun/bounty/u-adzinsyariif-the-router-s-alibi-28df300e?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-the-router-s-alibi-28df300e)
 
 One funny line, 140 characters or fewer, as the excuse a WiFi router gives for
 dropping the connection at the worst possible moment.
